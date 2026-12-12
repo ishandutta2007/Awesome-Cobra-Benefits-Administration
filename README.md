@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Gusto COBRA Administration](https://gusto.com)**  
-
-  Automated COBRA administration integrated directly into Gusto Payroll & Benefits, handling qualifying event triggers, election notices, premium collection, and carrier updates.
-
-
-
-- **[WEX Health](https://wexinc.com)**  
-
-  Enterprise benefits administration cloud platform offering automated COBRA compliance, direct billing, carrier connectivity, and consumer-directed health account integration.
-
-
-
-- **[HealthEquity](https://healthequity.com)**  
-
-  Leading health savings and benefits administrator providing end-to-end COBRA continuation management, participant portals, and statutory notice fulfillment.
-
-
-
-- **[Flores & Associates](https://flores247.com)**  
-
-  Specialized third-party administrator (TPA) delivering automated COBRA compliance, retiree billing, and tax-advantaged benefit account administration.
-
-
-
-- **[Chard Snyder (Ascensus)](https://chard-snyder.com)**  
-
-  Full-service employee benefit administrator offering automated COBRA notice generation, premium billing, and carrier eligibility tracking.
-
-
-
-- **[TASC (Total Administrative Services Corporation)](https://tasconline.com)**  
-
-  Cloud-based benefits administration platform featuring Universal Benefit Account COBRA management, audit guarantees, and automated compliance workflows.
-
-
-
-- **[Clarity Benefit Solutions](https://claritybenefitsolutions.com)**  
-
-  Employee benefits technology provider combining automated COBRA administration, carrier EDI feeds, and consumer-driven health plans.
-
-
-
-- **[CobraGuard](https://cobraguard.net)**  
-
-  Dedicated COBRA compliance and administration platform offering certified notice delivery, premium billing, and financial penalty protection.
-
-
-
-- **[Navia Benefit Solutions](https://naviabenefits.com)**  
-
-  Employer benefits administrator providing streamlined COBRA continuation administration, online participant election, and automated carrier notifications.
-
-
-
-- **[Basic Pacific](https://basicpacific.com)**  
-
-  HR and benefits compliance platform offering automated COBRA administration, qualifying event tracking, and grace-period management.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Gusto COBRA Administration](https://gusto.com)** | Automated COBRA administration integrated directly into Gusto Payroll & Benefits, handling qualifying event triggers, election notices, premium collection, and carrier updates. | $0/mo (with Gusto-brokered insurance) or $30/mo (broker-integrated); requires Gusto core plan from $49/mo base + per-person fee | No free trial on core plans; occasional time-limited free trials on select add-ons only | ~$9.3B valuation ($1B+ annual revenue) |
+| **[WEX Health](https://wexinc.com)** | Enterprise benefits administration cloud platform offering automated COBRA compliance, direct billing, carrier connectivity, and consumer-directed health account integration. | Quote-based enterprise/mid-market PEPM (per-employee-per-month) pricing; no public flat-rate tier | No self-serve free trial; free scheduled product demo available upon request | $2.66B annual revenue (2025) |
+| **[Chard Snyder (Ascensus)](https://chard-snyder.com)** | Full-service employee benefit administrator offering automated COBRA notice generation, premium billing, and carrier eligibility tracking. | Quote-based monthly base fee + per-participant/activation PEPM fee (varies by headcount & bundled benefits) | No free trial (formal onboarding & PHI/carrier setup required); consultation/demo available | Subsidiary of WEX Inc. ($2.66B annual revenue) |
+| **[HealthEquity](https://healthequity.com)** | Leading health savings and benefits administrator providing end-to-end COBRA continuation management, participant portals, and statutory notice fulfillment. | ~$0.45–$0.80+ PEPM employer base fee (or 2% statutory participant surcharge); often subsidized via carrier partners | No self-serve free trial; scheduled employer/broker platform demo available | $1.20B annual revenue (FY2025) |
+| **[TASC (Total Administrative Services Corporation)](https://tasconline.com)** | Cloud-based benefits administration platform featuring Universal Benefit Account COBRA management, audit guarantees, and automated compliance workflows. | Quote-based monthly base fee + per-participant PEPM fee (or 2% statutory participant surcharge) | No free trial (requires formal SLA & setup kit); custom proposal/demo available | ~$100M–$130M est. annual revenue |
+| **[Navia Benefit Solutions](https://naviabenefits.com)** | Employer benefits administrator providing streamlined COBRA continuation administration, online participant election, and automated carrier notifications. | ~$1,000–$1,200/yr (≤75 employees); $0.20–$0.75 PEPM ($75/mo min) + $50/plan setup (75+ employees) | No self-serve free trial; custom consultation and quote available | ~$62M–$65M est. annual revenue |
+| **[Clarity Benefit Solutions](https://claritybenefitsolutions.com)** | Employee benefits technology provider combining automated COBRA administration, carrier EDI feeds, and consumer-driven health plans. | Quote-based PEPM pricing (varies by employee count & bundled FSA/HSA/COBRA modules) | No free version or self-serve free trial; scheduled demo and consultation available | ~$24M–$100M est. annual revenue |
+| **[Flores & Associates](https://flores247.com)** | Specialized third-party administrator (TPA) delivering automated COBRA compliance, retiree billing, and tax-advantaged benefit account administration. | Quote-based PEPM fee + 2% statutory COBRA surcharge (implementation fees frequently waived) | No free trial (requires formal eligibility file & portal setup); waived setup fees sometimes offered | ~$25M–$50M est. annual revenue |
+| **[CobraGuard](https://cobraguard.net)** | Dedicated COBRA compliance and administration platform offering certified notice delivery, premium billing, and financial penalty protection. | $99/mo (up to ~10 employees); $299+/mo (100–500 employees) + $500–$2,000+ setup fee | 90-day risk-free trial / transition promotion ("90 Days Free"); no permanent free tier | ~$5M–$10M+ est. annual revenue |
+| **[Basic Pacific](https://basicpacific.com)** | HR and benefits compliance platform offering automated COBRA administration, qualifying event tracking, and grace-period management. | Quote-based flat monthly/annual fee by headcount tier or PPPM fee + 2% statutory surcharge | No free trial (regional TPA requiring formal employer onboarding); custom quote available | Private (Undisclosed; regional TPA) |
 
 
 
