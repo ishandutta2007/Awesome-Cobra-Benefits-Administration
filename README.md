@@ -61,7 +61,7 @@ The broader **U.S. employee benefits administration and COBRA compliance softwar
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[n8n](https://github.com/n8n-io/n8n)** [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code/open-source workflow automation engine for orchestrating HRIS termination webhooks, 14-day/44-day notice timers, and carrier SFTP uploads.
